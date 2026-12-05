@@ -6,17 +6,17 @@ const config: Config = {
     extend: {
       colors: {
         neon: {
-          DEFAULT: "#39FF14",
-          50: "#E8FFE2",
-          100: "#C5FFB8",
-          200: "#8FFF6E",
-          300: "#5AFF2E",
-          400: "#39FF14",
-          500: "#2ED60F",
-          600: "#24AD0C",
-          700: "#1A840A",
-          800: "#115B07",
-          900: "#083204",
+          DEFAULT: "#BC13FE",
+          50: "#F6E2FF",
+          100: "#ECC5FF",
+          200: "#DA8FFF",
+          300: "#C94DFF",
+          400: "#BC13FE",
+          500: "#9E0FD6",
+          600: "#7E0CAD",
+          700: "#5F0A84",
+          800: "#40075B",
+          900: "#220432",
         },
         dark: {
           DEFAULT: "#0a0a0a",
@@ -31,14 +31,14 @@ const config: Config = {
         sans: ["Inter", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        neon: "0 0 5px #39FF14, 0 0 20px rgba(57, 255, 20, 0.3)",
-        "neon-lg": "0 0 10px #39FF14, 0 0 40px rgba(57, 255, 20, 0.4), 0 0 80px rgba(57, 255, 20, 0.1)",
-        "neon-sm": "0 0 3px #39FF14, 0 0 10px rgba(57, 255, 20, 0.2)",
-        glow: "0 0 15px rgba(57, 255, 20, 0.15)",
+        neon: "0 0 5px #BC13FE, 0 0 20px rgba(188, 19, 254, 0.3)",
+        "neon-lg": "0 0 10px #BC13FE, 0 0 40px rgba(188, 19, 254, 0.4), 0 0 80px rgba(188, 19, 254, 0.1)",
+        "neon-sm": "0 0 3px #BC13FE, 0 0 10px rgba(188, 19, 254, 0.2)",
+        glow: "0 0 15px rgba(188, 19, 254, 0.15)",
       },
       backgroundImage: {
         "grid-pattern":
-          "linear-gradient(rgba(57, 255, 20, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(57, 255, 20, 0.03) 1px, transparent 1px)",
+          "linear-gradient(rgba(188, 19, 254, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(188, 19, 254, 0.03) 1px, transparent 1px)",
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
       },
       backgroundSize: {
@@ -46,8 +46,8 @@ const config: Config = {
       },
       keyframes: {
         "glow-pulse": {
-          "0%, 100%": { boxShadow: "0 0 5px rgba(57, 255, 20, 0.3)" },
-          "50%": { boxShadow: "0 0 20px rgba(57, 255, 20, 0.6)" },
+          "0%, 100%": { boxShadow: "0 0 5px rgba(188, 19, 254, 0.3)" },
+          "50%": { boxShadow: "0 0 20px rgba(188, 19, 254, 0.6)" },
         },
         shimmer: {
           "0%": { backgroundPosition: "-200% 0" },

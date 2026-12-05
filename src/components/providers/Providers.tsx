@@ -19,7 +19,7 @@ export default function Providers({ children }: { children: React.ReactNode }) {
             fontSize: "14px",
           },
           success: {
-            iconTheme: { primary: "#39FF14", secondary: "#000" },
+            iconTheme: { primary: "#BC13FE", secondary: "#000" },
           },
           error: {
             iconTheme: { primary: "#f87171", secondary: "#000" },

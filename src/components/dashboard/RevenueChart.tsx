@@ -79,7 +79,7 @@ export default function RevenueChart({ data }: RevenueChartProps) {
           />
           <Bar
             dataKey="revenue_usd"
-            fill="#39FF14"
+            fill="#BC13FE"
             radius={[6, 6, 0, 0]}
             maxBarSize={56}
           />

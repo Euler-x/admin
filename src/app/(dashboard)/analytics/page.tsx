@@ -43,7 +43,7 @@ const LEGACY_PERIODS = [
 
 const CHART_GRID = "#1a1a1a";
 const CHART_TEXT = "#6b7280";
-const NEON = "#39FF14";
+const NEON = "#BC13FE";
 const RED = "#ef4444";
 const AMBER = "#f59e0b";
 const BLUE = "#3b82f6";

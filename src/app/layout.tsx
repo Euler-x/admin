@@ -3,8 +3,8 @@ import Providers from "@/components/providers/Providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "EulerX Admin — Dashboard",
-  description: "EulerX admin dashboard for managing the trading platform.",
+  title: "StackAlpha Admin — Dashboard",
+  description: "StackAlpha admin dashboard for managing the trading platform.",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",

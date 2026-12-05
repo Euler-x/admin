@@ -50,9 +50,9 @@ export default function LoginPage() {
       >
         <div className="text-center mb-10">
           <div className="inline-flex items-center justify-center h-16 w-16 rounded-2xl bg-white/[0.04] border border-white/[0.06] mb-4 overflow-hidden">
-            <img src="/icon.svg" alt="EulerX" className="h-12 w-12" />
+            <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-12 w-12" />
           </div>
-          <h1 className="text-2xl font-bold text-white">EulerX Admin</h1>
+          <h1 className="text-2xl font-bold text-white">StackAlpha Admin</h1>
           <p className="text-sm text-gray-400 mt-2">Sign in with your admin credentials</p>
         </div>
 
@@ -61,7 +61,7 @@ export default function LoginPage() {
             <Input
               label="Email"
               type="email"
-              placeholder="admin@eulerx.com"
+              placeholder="admin@stackalpha.xyz"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               autoComplete="email"

@@ -56,9 +56,9 @@ export default function MobileNav({ isOpen, onClose }: MobileNavProps) {
             <div className="flex items-center justify-between p-6 border-b border-white/5">
               <div className="flex items-center gap-3">
                 <div className="h-9 w-9 rounded-xl bg-white/[0.04] border border-white/[0.06] flex items-center justify-center overflow-hidden">
-                  <img src="/icon.svg" alt="EulerX" className="h-7 w-7" />
+                  <img src="https://res.cloudinary.com/dgzxh3ccq/image/upload/v1796486587/5_q7zxsy.jpg" alt="StackAlpha" className="h-7 w-7" />
                 </div>
-                <span className="text-xl font-bold text-gradient">EulerX</span>
+                <span className="text-xl font-bold text-gradient">StackAlpha</span>
               </div>
               <button
                 onClick={onClose}

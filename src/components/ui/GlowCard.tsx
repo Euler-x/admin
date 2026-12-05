@@ -11,7 +11,7 @@ interface GlowCardProps {
   onClick?: () => void;
 }
 
-export default function GlowCard({ className, glowColor = "rgba(57, 255, 20, 0.15)", children, onClick }: GlowCardProps) {
+export default function GlowCard({ className, glowColor = "rgba(188, 19, 254, 0.15)", children, onClick }: GlowCardProps) {
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);

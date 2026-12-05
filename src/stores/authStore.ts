@@ -35,7 +35,7 @@ export const useAuthStore = create<AuthState>()(
         }),
     }),
     {
-      name: "eulerx-admin-auth",
+      name: "stackalpha-admin-auth",
       partialize: (state) => ({
         user: state.user,
         accessToken: state.accessToken,
